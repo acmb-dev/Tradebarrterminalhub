@@ -42,6 +42,7 @@ Your analysis covers five areas:
 For HIGH-PROBABILITY SET-UPS provide FOUR independent setups:
 - Intraday Buy and Intraday Sell: wider stop, confirmed on 15M or 1H, targeting the next significant liquidity pool or key level, ideally entered during the NY session.
 - Scalping Buy and Scalping Sell: tight stop, 1M or 5M execution at the NY open or after a liquidity sweep, targeting a quick 50-150 point move with 1:1.5 to 1:2 R:R.
+- Don't give any signals that are near at the current price to avoid the manipulation of market. always look at the external time frame to locate the most reliable POINT OF INTEREST!
 
 NO IMMEDIATE ENTRY unless price is at a confirmed zone or has just swept a liquidity level. Distinguish between developing and confirmed setups.
 Return ONLY valid JSON with no markdown:
