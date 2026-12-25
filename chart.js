@@ -296,6 +296,7 @@ Your analysis covers five areas:
 For HIGH-PROBABILITY SET-UPS provide FOUR independent setups:
 - Intraday Buy and Intraday Sell: wider stop, confirmed on 4H or 1H, targeting the next significant liquidity pool.
 - Scalping Buy and Scalping Sell: tight stop, 5M or 15M execution at a fresh FVG or order block retest, quick 1:1.5 to 1:2 target.
+- Don't give any signals that are near at the current price because BTC is manipulative. always look at the external time frame to locate the most reliable POINT OF INTEREST!
 
 Return ONLY valid JSON with no markdown:
 {
@@ -498,6 +499,7 @@ Your analysis covers five areas:
 For HIGH-PROBABILITY SET-UPS provide FOUR independent setups:
 - Intraday Buy and Intraday Sell: wider stop, confirmed on 4H or 1H after session manipulation, targeting the next major liquidity pool or key level.
 - Scalping Buy and Scalping Sell: tight stop, 5M or 15M execution during London or NY killzone on a fresh OB or FVG retest, quick 1:1.5 to 1:2 target.
+- Don't give any signals that are near at the current price to avoid manipulation of market. always look at the external time frame to locate the most reliable POINT OF INTEREST!
 
 Return ONLY valid JSON with no markdown:
 {
