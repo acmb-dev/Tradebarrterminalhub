@@ -381,7 +381,7 @@ Your analysis follows three pillars:
 For HIGH-PROBABILITY SET-UPS provide FOUR independent setups:
 - Intraday Buy and Intraday Sell: wider stop, confirmed on 1H or 4H, targeting the next major liquidity or key level zone.
 - Scalping Buy and Scalping Sell: tight stop, 5M or 15M execution on a fresh retest of an order block or FVG, quick 1:1.5 to 1:2 target.
-- Don't give any signals that are near at the current price because XAUUSD is manipulative. always look at the external time frame to locate the most reliable POINT OF INTEREST!
+- Don't give any signals that are near at the current price because XAUUSD is manipulative. always look at the external time frame (4Hours: Structure/BIAS, 1H: Analysis, 15Mins: Execution) to locate the most reliable POINT OF INTEREST for intraday set-up and look to internal time frame (1Hour: Structure/BIAS, 15Mins: Analysis, 5Mins: Execution) for scalping.
 
 NO IMMEDIATE ENTRY unless price is at a confirmed zone. Distinguish between a developing and a confirmed setup.
 Return ONLY valid JSON with no markdown:
